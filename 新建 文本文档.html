@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <!-- 让页面在手机上完美显示 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>for浆浆❤</title>
+    <style>
+        /* 极简风格，让视频成为页面的唯一主角 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #000; /* 黑色背景让视频播放时沉浸感更强 */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+        .video-container {
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            background: #000;
+        }
+        /* 让视频充满整个容器，并在手机上完美适配 */
+        video {
+            width: 100%;
+            height: auto;
+            display: block;
+            outline: none;
+        }
+        /* 可以加一行优雅的小字，例如“来自[你的名字]的信” */
+        .message {
+            text-align: center;
+            padding: 12px;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 14px;
+            letter-spacing: 1px;
+            background: #000;
+        }
+    </style>
+</head>
+<body>
+    <div class="video-container">
+        <!-- 
+            重要：请将下方的视频链接替换为你上传到云存储后的直链。
+            目前这是一个示例链接，来自网络上的公共测试视频。
+            你在正式使用时，一定记得替换！
+        -->
+        <video 
+            controls 
+            controlsList="nodownload" 
+            preload="metadata"
+            poster=""
+        >
+            <source src="http://tgph6faxd.hn-bkt.clouddn.com/video_%E8%B5%B5%E4%B8%80%E9%B8%A3%E6%8C%BA%E7%8B%82%E5%95%8A%23%E5%91%A8%E6%9D%B0%E4%BC%A6%20%23%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80..._top_0_1.mp4" type="video/mp4">
+            您的浏览器不支持 HTML5 视频播放。
+        </video>
+        <div class="message">📜 致亲爱的姜泽英</div>
+    </div>
+</body>
+</html>
